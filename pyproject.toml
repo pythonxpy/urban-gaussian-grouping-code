@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urban-gaussian-grouping"
+version = "0.1.0"
+description = "Reference kernels for global-local aerial instance supervision and voxel-grid planning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+field = ["scipy>=1.8"]
+
+[project.urls]
+Homepage = "https://pythonxpy.github.io/urban-gaussian-grouping/"
+Repository = "https://github.com/pythonxpy/urban-gaussian-grouping-code"
+
+[project.scripts]
+urban-grouping = "urban_gaussian_grouping.__main__:main"
+
+[tool.setuptools]
+packages = ["urban_gaussian_grouping"]
